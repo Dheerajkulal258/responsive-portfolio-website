@@ -1,0 +1,125 @@
+body{
+    scroll-behavior:smooth;
+    font-family:Arial;
+}
+
+.hero-section{
+    height:100vh;
+    background:linear-gradient(to right,#0f172a,#2563eb);
+}
+
+.profile-img{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.profile-img{
+    cursor:pointer;
+}
+/* =========================
+   Profile Image
+========================= */
+
+.profile-container{
+    display:flex;
+    justify-content:center;
+}
+
+.profile-img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+    cursor:pointer;
+    border:5px solid white;
+    transition:0.4s ease;
+    box-shadow:0px 10px 30px rgba(0,0,0,0.4);
+}
+
+.profile-img:hover{
+    transform:scale(1.05);
+    box-shadow:0px 15px 40px rgba(37,99,235,0.5);
+}
+
+/* =========================
+   Modal Styling
+========================= */
+
+.custom-modal{
+    background:rgba(15,23,42,0.85);
+    backdrop-filter:blur(10px);
+    border:none;
+    border-radius:25px;
+    overflow:hidden;
+}
+
+.full-profile-img{
+    max-height:85vh;
+    border-radius:20px;
+    animation:zoomIn 0.4s ease;
+}
+
+/* Close Button */
+
+.custom-close{
+    position:absolute;
+    top:15px;
+    right:15px;
+    z-index:1000;
+    font-size:20px;
+}
+
+/* Animation */
+
+@keyframes zoomIn{
+
+    from{
+        transform:scale(0.7);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+.skill-card{
+    background:white;
+    border-radius:15px;
+    transition:0.4s;
+    box-shadow:0px 5px 10px rgba(0,0,0,0.2);
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    background:#2563eb;
+    color:white;
+}
+
+.project-card{
+    transition:0.4s;
+    border:none;
+    box-shadow:0px 5px 10px rgba(0,0,0,0.2);
+}
+
+.project-card:hover{
+    transform:scale(1.05);
+}
+
+form input,
+form textarea{
+    border-radius:10px;
+}
+
+button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
